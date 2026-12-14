@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101012">
+  <title>EventHive — Campus events and QR tickets</title>
+  <meta name="description" content="Explore campus events, reserve a free spot and check in guests with EventHive. See the student and organiser experience in a sample walkthrough.">
+  <meta property="og:title" content="EventHive — Your campus after hours">
+  <meta property="og:description" content="From live gigs to late-night hackathons. Discover campus events and see how QR check-in works.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://sahil7103.github.io/eventhive-site/music.jpg">
+  <meta property="og:url" content="https://sahil7103.github.io/eventhive-site/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sahil7103.github.io/eventhive-site/music.jpg">
+  <link rel="icon" href="icon.png">
+  <link rel="preload" href="Gro-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="icon.png" width="46" height="46" alt="">EventHive</a>
+    <nav aria-label="Main"><a href="#events">Events</a><a href="#organisers">For organisers</a></nav>
+    <a class="button outline" href="#events">Try the demo <span aria-hidden="true">↘</span></a>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="intro">
+        <h1>Your campus.<br><em>After hours.</em></h1>
+        <p>Find a gig, join a workshop or cheer from the stands. Keep your plans and QR tickets together in EventHive.</p>
+        <a class="button" href="#events">Explore sample events <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure>
+        <img src="music.jpg" width="768" height="512" fetchpriority="high" alt="Students raising their hands under confetti at a sunset concert">
+        <figcaption><strong>Afterglow Live</strong>Open Air Theatre · 6:30 PM</figcaption>
+      </figure>
+    </section>
+    <section id="events" class="wrap section">
+      <h2>Pick your next event.</h2>
+      <p>Choose a sample event to preview registration, the ticket and gate check-in.</p>
+      <div class="events">
+        <button data-code="01"><img src="music.jpg" alt=""><span>Music Society · 6:30 PM</span><strong>Afterglow Live</strong><small>Open Air Theatre</small></button>
+        <button data-code="02"><img src="tech.jpg" alt=""><span>Code Club · 5:00 PM</span><strong>Hack the Night</strong><small>Innovation Lab</small></button>
+        <button data-code="03"><img src="sports.jpg" alt=""><span>Sports Council · 4:00 PM</span><strong>Courtside 3×3</strong><small>North Court</small></button>
+        <button data-code="04"><img src="arts.jpg" alt=""><span>Art Collective · 11:00 AM</span><strong>Ink &amp; Paper</strong><small>Design Studio</small></button>
+      </div>
+    </section>
+    <section id="organisers" class="wrap section split">
+      <div><h2>Running the door?</h2><p>The organiser dashboard keeps the guest list and check-in count together. EventHive works offline, with registrations and check-ins stored on the same device.</p></div>
+      <dl>
+        <dt>Create a listing</dt><dd>Choose a cover, venue, start time and seat limit.</dd>
+        <dt>Find a guest</dt><dd>Choose a registration, enter a ticket code or select a saved QR image on mobile.</dd>
+        <dt>Confirm entry</dt><dd>Check the guest in once. A second check shows that the ticket has already been used.</dd>
+      </dl>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><img src="icon.png" width="40" height="40" alt="">EventHive</a><a href="#top">Back to top ↑</a></footer>
+  <dialog aria-labelledby="event-title">
+    <form method="dialog"><button aria-label="Close preview">×</button></form>
+    <img id="cover" alt="">
+    <div class="pass">
+      <span id="details"></span><h2 id="event-title"></h2><p id="venue"></p>
+      <div aria-live="polite"><strong id="status"></strong><p id="hint"></p></div>
+      <button class="button" id="advance"></button>
+    </div>
+  </dialog>
+</body>
+</html>
